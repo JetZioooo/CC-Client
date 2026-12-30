@@ -1,6 +1,6 @@
 # CC-Client
 
-CC Client is a personal, non-commercial launcher for Minecraft: Java Edition.
+CMioClient is a free, non-commercial launcher for Minecraft: Java Edition, shared only with a small private group of friends.
 
 - Installs Fabric and performance mods (such as Sodium and Lithium)
 - Aims to run better on low-end PCs
